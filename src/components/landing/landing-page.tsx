@@ -26,7 +26,6 @@ export function LandingPage() {
       <PainSection />
       <BridgeText text={bridgeTexts.afterPain} />
       <EnemyComparisonSection />
-      <BridgeText text={bridgeTexts.afterEnemyComparison} />
       <ResultsSection />
       <BridgeText text={bridgeTexts.afterResults} />
       <FounderSection />
