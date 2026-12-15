@@ -7,8 +7,9 @@ import { FounderSection } from "./sections/founder-section";
 import { HeroSection } from "./sections/hero-section";
 import { LandingFooter } from "./sections/landing-footer";
 import { NotForSection } from "./sections/not-for-section";
-import { PainSection } from "./sections/pain-section";
-import { RealitySection } from "./sections/reality-section";
+import { OfferSection } from "./sections/offer-section";
+import { ProblemSection } from "./sections/problem-section";
+import { ProofSection } from "./sections/proof-section";
 import { ResultsSection } from "./sections/results-section";
 
 export function LandingPage() {
@@ -21,15 +22,15 @@ export function LandingPage() {
 
       <HeroSection />
       <BridgeText text={bridgeTexts.afterHero} />
-      <RealitySection />
-      <BridgeText text={bridgeTexts.afterReality} />
-      <PainSection />
-      <BridgeText text={bridgeTexts.afterPain} />
+      <ProblemSection />
+      <BridgeText text={bridgeTexts.afterProblem} />
       <EnemyComparisonSection />
       <ResultsSection />
+      <ProofSection />
       <BridgeText text={bridgeTexts.afterResults} />
       <FounderSection />
       <NotForSection />
+      <OfferSection />
       <FaqSection />
       <EmailCtaSection />
       <LandingFooter />

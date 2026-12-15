@@ -15,19 +15,19 @@ export const hero = {
   imageAlt: "Vista principal del hub de clientes de Zeta Voice",
 };
 
-export type RealityTruth = {
+export type ProblemTruth = {
   step: string;
   hook: string;
   body: string;
 };
 
-export const realitySection: SectionMeta = {
-  eyebrow: "3 verdades incómodas para tu cartera",
-  title: "Lo que está pasando en tu LinkedIn hoy.",
-  subtitle: "",
+export const problemSection: SectionMeta = {
+  eyebrow: "Lo que pasa mientras tú no publicas",
+  title: "Sabes que deberías publicar. Y no haces nada.",
+  subtitle: "Primero lo que pasa fuera. Después lo que te dices dentro.",
 };
 
-export const realityTruths: RealityTruth[] = [
+export const problemTruths: ProblemTruth[] = [
   {
     step: "01",
     hook: "Te investigan y no te lo dicen.",
@@ -45,19 +45,16 @@ export const realityTruths: RealityTruth[] = [
   },
 ];
 
-export const painSection: SectionMeta = {
-  eyebrow: "Lo que vives cada lunes",
-  title: "Sabes que deberías publicar. Y no haces nada.",
-  subtitle: "Marca mentalmente la que has dicho en voz alta este mes.",
-};
+export const problemSymptomsLead =
+  "Y esto es lo de dentro. Marca la que hayas dicho en voz alta este mes.";
 
-export type PainSymptom = {
+export type ProblemSymptom = {
   icon: string;
   title: string;
   body: string;
 };
 
-export const painSymptoms: PainSymptom[] = [
+export const problemSymptoms: ProblemSymptom[] = [
   {
     icon: "01",
     title: "«Mañana lo publico, hoy no tengo tiempo»",
@@ -206,9 +203,9 @@ export type ScenePhoto = {
 export const founders = {
   noteTitle: "Yo también dejé de publicar",
   noteParagraphs: [
-    "Como creador, construí una audiencia de más de 2 millones de vistas. Aprendí cómo captar atención y generar interés. Y era una gran pasión. Pero con las responsabilidades profesionales reales, me vi obligado a dejarlo.",
-    "Contratar editores o una agencia me exigía demasiadas reuniones para resultados mediocres. ChatGPT daba pena leerlo y no era una solución completa. ¡No había algo premium para el profesional que quiere publicar pero tiene mil cosas que hacer!",
-    "Así que construí Zeta Voice para mí. Un sistema que extrae mi historia, experiencia y conocimiento, y publica en piloto automático con mi propia voz. Si quieres ver exactamente cómo lo hacemos por dentro, déjame tu correo aquí abajo.",
+    "Hice más de dos millones de vistas como creador. Te lo cuento no porque tenga nada que ver con tu sector, sino porque ahí aprendí lo único que importa: la atención se gana apareciendo. Todas las semanas. Y que dejar de aparecer te borra en un mes.",
+    "Lo dejé cuando el trabajo de verdad me comió la agenda. Y probé lo mismo que has probado tú: editores, una agencia, ChatGPT. Demasiadas reuniones para resultados mediocres, y textos que no sonaban a mí.",
+    "Así que construí Zeta Voice para mí. Un sistema que saca mi historia, mi experiencia y lo que sé, y publica con mi voz sin que yo me siente a escribir. Si quieres ver qué incluye y cuánto cuesta, lo tienes un poco más abajo.",
   ],
   founder: {
     name: "David",
@@ -219,40 +216,9 @@ export const founders = {
   } satisfies FounderProfile,
   scenePhotos: [
     {
-      src: "/landing/grabando-horizontal.png",
-      alt: "David grabando contenido de vídeo",
-      label: "Grabando",
-      aspect: "horizontal",
-      colSpan: 2,
-    },
-    {
       src: "/landing/grabando-corporativo-vertical.png",
-      alt: "David grabando contenido corporativo vertical",
+      alt: "David Martín grabando contenido",
       label: "Grabando",
-      aspect: "vertical",
-    },
-    {
-      src: "/landing/perfil-tiktok.PNG",
-      alt: "Perfil de TikTok de David, creador de contenido",
-      label: "TikTok Fútbol",
-      aspect: "vertical",
-    },
-    {
-      src: "/landing/programando-norrsken.jpg",
-      alt: "David en un espacio de trabajo Norrsken",
-      label: "Tech",
-      aspect: "vertical",
-    },
-    {
-      src: "/landing/programando-terraza.jpg",
-      alt: "David programando al aire libre en una terraza",
-      label: "Visión",
-      aspect: "vertical",
-    },
-    {
-      src: "/landing/programando-cafeteria.jpg",
-      alt: "David trabajando en una cafetería",
-      label: "Pasión",
       aspect: "vertical",
     },
   ] satisfies ScenePhoto[],
@@ -293,6 +259,73 @@ export const notFor: {
       text: "Quieres que te conozcan y vender más, sin pasarte horas delante del teclado cada semana.",
     },
   ],
+};
+
+export const proofSection: SectionMeta = {
+  eyebrow: "Prueba, no adjetivos",
+  title: "Lo que te puedo enseñar hoy, y lo que no.",
+  subtitle: "",
+};
+
+export type ProofCase = {
+  name: string;
+  role: string;
+  result: string;
+};
+
+/**
+ * Vacío a propósito: no inventamos casos.
+ * En cuanto haya uno con cifra y con nombre, se añade aquí y la sección lo pinta sola.
+ */
+export const proofCases: ProofCase[] = [];
+
+export const proofNote = {
+  paragraphs: [
+    "No te voy a enseñar cuarenta casos de éxito. No los tengo. Llevamos poco, y prefiero decírtelo yo antes de que lo pienses tú.",
+    "Tampoco te voy a enseñar capturas de cuentas que no son mías, ni porcentajes sacados de un informe que ninguno de los dos ha leído.",
+    "Lo que sí te puedo enseñar es el sistema por dentro: el contexto que carga sobre tu empresa, cómo escribe un post con tu voz y cómo lo apruebas desde el móvil en menos de un minuto.",
+    "Lo miras tú y decides tú. A estas alturas es la única prueba que me parece honesta.",
+  ],
+};
+
+export const offerSection: SectionMeta = {
+  eyebrow: "Qué recibes y qué cuesta",
+  title: "99 € al mes. Esto es lo que entra.",
+  subtitle: "",
+};
+
+export type OfferItem = {
+  title: string;
+  body: string;
+};
+
+export const offerItems: OfferItem[] = [
+  {
+    title: "De 1 a 5 posts por semana, escritos con tu voz",
+    body: "No son plantillas rellenadas. El sistema busca el ángulo en tu sector, escribe el post y te lo deja listo.",
+  },
+  {
+    title: "Un onboarding, una vez",
+    body: "Una hora contándonos quién eres, qué haces y cómo piensas. Es introspección, no formulario. Y no se repite.",
+  },
+  {
+    title: "Aprobación desde el móvil",
+    body: "Te llega un aviso. Lees, apruebas con un toque, publicado. Menos de diez minutos a la semana.",
+  },
+  {
+    title: "El contexto de tu empresa, en un sitio",
+    body: "Deja de estar repartido entre audios de WhatsApp, Notion y lo que recuerdes. Cada iteración lo deja mejor.",
+  },
+];
+
+export const offerPrice = {
+  amount: "99 €",
+  period: "al mes",
+  lines: [
+    "Te lo digo aquí y no al final, para que no pierdas diez minutos si no es tu rango.",
+  ],
+  sayNo:
+    "Y si lo que esperas es que el sistema escriba sin que tú cuentes nada, no entres. Esto saca lo que ya sabes. No lo inventa.",
 };
 
 export const faqSection: SectionMeta = {
@@ -343,9 +376,7 @@ export const microcopy = {
 export const bridgeTexts = {
   afterHero:
     "No es una opinión. Es lo que pasa cada semana en tu perfil.",
-  afterReality:
-    "Pero la verdad es que saberlo no cambia nada.",
-  afterPain:
+  afterProblem:
     "Y lo intentaste arreglar. Dos veces.",
   afterResults:
     "Esto no lo diseñó una IA ni una consultora. Lo construyó alguien que lo necesitaba tanto como tú.",
