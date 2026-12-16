@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { proofCases, proofNote, proofSection } from "../landing-data";
 import { useScrollReveal, useStaggerGridVariants } from "../landing-motion";
 import { SectionTitle } from "../ui/section-title";
+import { SignupCta } from "../ui/signup-cta";
 import { sectionClass } from "./constants";
 
 export function ProofSection() {
@@ -23,6 +24,8 @@ export function ProofSection() {
           <p key={paragraph}>{paragraph}</p>
         ))}
       </div>
+
+      <SignupCta className="mt-10" />
 
       {proofCases.length > 0 ? (
         <motion.div

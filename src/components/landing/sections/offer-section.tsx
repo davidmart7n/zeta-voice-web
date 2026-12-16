@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { offerItems, offerPrice, offerSection } from "../landing-data";
 import { useScrollReveal, useStaggerGridVariants } from "../landing-motion";
 import { SectionTitle } from "../ui/section-title";
+import { SignupCta } from "../ui/signup-cta";
 import { sectionClass } from "./constants";
 
 export function OfferSection() {
@@ -49,7 +50,9 @@ export function OfferSection() {
             <p key={line}>{line}</p>
           ))}
         </div>
-        <p className="mt-6 max-w-2xl border-t border-cyan-400/20 pt-6 text-sm text-zinc-400">
+        <SignupCta className="mt-8" />
+
+        <p className="mt-8 max-w-2xl border-t border-cyan-400/20 pt-6 text-sm text-zinc-400">
           {offerPrice.sayNo}
         </p>
       </div>

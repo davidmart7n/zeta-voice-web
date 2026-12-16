@@ -1,6 +1,5 @@
 import { bridgeTexts } from "./landing-data";
 import { BridgeText } from "./bridge-text";
-import { EmailCtaSection } from "./sections/email-cta-section";
 import { EnemyComparisonSection } from "./sections/enemy-comparison-section";
 import { FaqSection } from "./sections/faq-section";
 import { FounderSection } from "./sections/founder-section";
@@ -11,6 +10,7 @@ import { OfferSection } from "./sections/offer-section";
 import { ProblemSection } from "./sections/problem-section";
 import { ProofSection } from "./sections/proof-section";
 import { ResultsSection } from "./sections/results-section";
+import { SignupCtaSection } from "./sections/signup-cta-section";
 
 export function LandingPage() {
   return (
@@ -32,7 +32,7 @@ export function LandingPage() {
       <NotForSection />
       <OfferSection />
       <FaqSection />
-      <EmailCtaSection />
+      <SignupCtaSection />
       <LandingFooter />
     </main>
   );

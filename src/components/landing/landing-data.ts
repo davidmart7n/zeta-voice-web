@@ -4,13 +4,25 @@ export type SectionMeta = {
   subtitle: string;
 };
 
+/** Única fuente de verdad del destino del CTA. Si cambia la URL, se cambia aquí. */
+export const appUrl = "https://app.zetamakers.com/auth/register";
+
+/**
+ * El CTA se repite en cuatro sitios (hero, prueba, oferta y cierre)
+ * y en los cuatro dice exactamente lo mismo. Eso es a propósito.
+ */
+export const signupCta = {
+  button: "Ver mi primer post gratis",
+  micro: "Cuenta gratis. Sin tarjeta, sin llamada.",
+};
+
 export const hero = {
   preheader: "PARA FOUNDERS B2B QUE NO TIENEN UNA HORA AL DÍA",
   title: "Eres el mejor en lo tuyo. Pero en LinkedIn no existes.",
   subtitle:
     "Llevas meses posponiéndolo por falta de tiempo. Y mientras tú callas, otros con la mitad de tu experiencia se están llevando tu mercado.",
-  cta: "Quiero cambiar esto (sin perder tiempo)",
-  ctaSubtext: "Sin tarjeta. Sin llamada.",
+  cta: "Ver mi primer post gratis",
+  ctaSubtext: "Cuenta gratis. El primero lo tienes escrito nada más entrar.",
   imageSrc: "/landing/antes-despues-voice.png",
   imageAlt: "Vista principal del hub de clientes de Zeta Voice",
 };
@@ -160,7 +172,7 @@ export type ResultOutcome = {
 export const resultsOutcomes: ResultOutcome[] = [
   {
     icon: "01",
-    title: "1 a 5 posts por semana sin perder un segundo",
+    title: "5 posts semanales sin perder un segundo",
     body: "Aparecen listos en tu móvil. Apruebas el lunes y sigues con tu semana. No vuelves a abrir un documento en blanco.",
     accent: "cyan",
   },
@@ -242,11 +254,11 @@ export const notFor: {
   notThem: [
     {
       icon: "✕",
-      text: "Acabas de empezar y no tienes presupuesto. El servicio no es para ti, la newsletter quizás.",
+      text: "Acabas de empezar y 99 € al mes te duelen de verdad. Entonces hoy no es para ti. Mira los tres posts gratis y vuelve cuando el precio sea una línea más en la cuenta.",
     },
     {
       icon: "✕",
-      text: "No quieres crecer. No te gusta vender ni que te vendan. Ni el servicio, ni la newsletter son para ti.",
+      text: "No quieres crecer. No te gusta vender ni que te vendan. Esto va de lo contrario, así que nos vamos a llevar mal.",
     },
   ],
   yesThem: [
@@ -301,7 +313,7 @@ export type OfferItem = {
 
 export const offerItems: OfferItem[] = [
   {
-    title: "De 1 a 5 posts por semana, escritos con tu voz",
+    title: "5 posts semanales, escritos con tu voz",
     body: "No son plantillas rellenadas. El sistema busca el ángulo en tu sector, escribe el post y te lo deja listo.",
   },
   {
@@ -322,7 +334,8 @@ export const offerPrice = {
   amount: "99 €",
   period: "al mes",
   lines: [
-    "Te lo digo aquí y no al final, para que no pierdas diez minutos si no es tu rango.",
+    "Antes de pagar nada, el sistema te escribe tres posts gratis. Si no suenan a ti, no sigues.",
+    "Y te digo el precio aquí y no al final, para que no pierdas diez minutos si no es tu rango.",
   ],
   sayNo:
     "Y si lo que esperas es que el sistema escriba sin que tú cuentes nada, no entres. Esto saca lo que ya sabes. No lo inventa.",
@@ -340,6 +353,14 @@ export const faqItems = [
     a: "No. Puedes hacerlo tú. Buscas la idea. Escribes el post. No te suena a ti. Lo reescribes. Le pides a la IA que le quite los emojis. Te los vuelve a poner. Buscas una imagen. No encaja. Otra. Le pones el logo. Se lo quitas. Son las 00:40 y mañana tienes tres reuniones. Eso es un martes. Nosotros hacemos ese martes veinte veces al mes, y tú lees y apruebas desde el móvil.",
   },
   {
+    q: "¿Qué pasa exactamente cuando me registro?",
+    a: "Creas la cuenta, nos cuentas quién eres y qué hace tu empresa, y el sistema te escribe el primer post con tu voz ahí mismo. El segundo te llega a las 24 horas y el tercero a las 48. Son tres y son gratis. A partir de ahí decides si te pasas a los 99 € al mes.",
+  },
+  {
+    q: "¿Tengo que poner la tarjeta para los tres posts?",
+    a: "No. Ni tarjeta, ni llamada, ni comercial detrás. Si los tres posts no suenan a ti, no haces nada y ahí se acaba.",
+  },
+  {
     q: "¿Cuánto tiempo me quita al principio?",
     a: "Al inicio completas un onboarding para que aprendamos quién eres, qué haces, qué has hecho y cómo piensas. Es introspección, no burocracia. A partir de ahí el sistema va solo: menos de 10 minutos a la semana si quieres pre-validar desde el móvil.",
   },
@@ -352,20 +373,33 @@ export const faqItems = [
     a: "La consistencia es inmediata. En las primeras semanas notarás más autoridad percibida en tu sector y entrada de conversaciones comerciales con clientes que te investigaban en la sombra.",
   },
   {
-    q: "¿Qué mandáis en el newsletter?",
-    a: "Ideas incómodas sobre tecnología, negocio y, sobre todo, cómo dominar el mercado publicando contenido premium a lo bestia sin mover un dedo.",
+    q: "¿Y si lo que escribe no suena a mí?",
+    a: "Entonces no lo publicas. Nada sale sin que tú lo leas y lo apruebes. Y para eso están los tres posts gratis: son la prueba, no un folleto. Si al leerlos piensas «yo esto no lo diría», lo sabrás el primer día y no el tercer mes.",
   },
 ];
 
-export const emailCta = {
-  title: "Te cuento los secretos de nuestros procesos.",
+export const signupClose = {
+  title: "Tres posts con tu voz. Gratis. Y luego decides.",
   paragraphs: [
-    "Corto y directo al valor.",
-    "Las claves que hacen que nuestros clientes estén en la mente de su audiencia todos los días sin escribir una sola línea.",
-    "Si entras, te educaré sobre el futuro del contenido y te venderé mis servicios. Si no te gusta, te das de baja con un click. No dejamos traumas psicológicos a nadie.",
-    "Pon tu correo si quieres recibir el primero hoy.",
+    "Creas la cuenta y el primer post lo tienes escrito nada más entrar. El segundo a las 24 horas. El tercero a las 48.",
+    "Los lees. Si suenan a ti, te pasas a 99 € al mes y publicas todas las semanas sin volver a abrir un documento en blanco. Si no suenan a ti, cierras la pestaña y no te vuelvo a escribir.",
+    "No hay tarjeta. No hay llamada. No hay demo de cuarenta y cinco minutos con un comercial esperando a que cojas el teléfono.",
   ],
-  button: "Recibir el primer correo hoy",
+  sayNo:
+    "Si lo que buscas es que alguien lo haga todo sin que tú cuentes nada, no te registres. Esto saca lo que ya sabes. No lo inventa.",
+};
+
+/**
+ * Texto de la newsletter. No se renderiza en ningun sitio ahora mismo:
+ * la ocultamos porque todavia no la tenemos activa (ver el bloque
+ * comentado en sections/signup-cta-section.tsx). Se guarda aqui para
+ * cuando arranque. Mientras tanto, la landing no la menciona en ningun
+ * sitio: no prometemos correos que hoy no salen.
+ */
+export const newsletter = {
+  title: "¿Todavía no quieres cuenta?",
+  body: "Te escribo con ideas incómodas sobre tecnología, negocio y cómo dominar tu mercado publicando sin mover un dedo. Si entras, te venderé mis servicios. Si no te gusta, te das de baja con un click. No dejamos traumas psicológicos a nadie.",
+  button: "Recibir el primer correo",
 };
 
 export const microcopy = {
