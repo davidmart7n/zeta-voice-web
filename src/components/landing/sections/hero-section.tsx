@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
-import { hero } from "../landing-data";
+import { appUrl, hero } from "../landing-data";
 import { useHeroImageMotion, useHeroStaggerVariants } from "../landing-motion";
 import { MotionButton } from "../ui/motion-button";
 import { sectionClass } from "./constants";
@@ -39,7 +39,7 @@ export function HeroSection() {
             {hero.subtitle}
           </motion.p>
           <motion.div variants={heroStagger.item} className="flex flex-col gap-3 sm:flex-row">
-            <MotionButton variant="primary" href="#apuntarme">
+            <MotionButton variant="primary" href={appUrl}>
               {hero.cta}
             </MotionButton>
           </motion.div>
